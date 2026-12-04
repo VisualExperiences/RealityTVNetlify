@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PicXL Media | 2-5 Minute Reality TV Pitch Reel — Production Proposal</title>
+
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Space Grotesk', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: '#090b10',
+            elevated: '#11151f',
+            card: '#151a26',
+            tealAccent: '#14b8a6',
+            amberAccent: '#f59e0b',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #090b10;
+      color: #e2e8f0;
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Clean White-Background Print / PDF Export */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-avoid-break {
+        break-inside: avoid;
+      }
+      .bg-obsidian,
+      .bg-elevated,
+      .bg-card,
+      [class*="bg-slate-"],
+      [class*="bg-teal-"],
+      [class*="bg-amber-"] {
+        background: #ffffff !important;
+        border-color: #cbd5e1 !important;
+        color: #0f172a !important;
+        box-shadow: none !important;
+      }
+      .text-white,
+      .text-slate-100,
+      .text-slate-200,
+      .text-slate-300,
+      .text-slate-400,
+      .text-slate-500 {
+        color: #1e293b !important;
+      }
+      .text-tealAccent,
+      .text-teal-300,
+      .text-teal-400,
+      .text-emerald-400 {
+        color: #0f766e !important;
+      }
+      .text-amberAccent,
+      .text-amber-200,
+      .text-amber-300,
+      .text-amber-400 {
+        color: #b45309 !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-slate-200 antialiased selection:bg-teal-500/30 selection:text-teal-200">
+
+  <!-- TOP STICKY NAVIGATION BAR -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-obsidian/90 backdrop-blur-md no-print">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <span class="w-2.5 h-2.5 rounded-full bg-tealAccent shadow-[0_0_10px_#14b8a6] shrink-0"></span>
+        <span id="nav-company" class="font-display font-bold text-sm tracking-wide uppercase text-white truncate">PicXL Media</span>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-7 text-xs font-medium text-slate-400">
+        <a href="#options" class="hover:text-tealAccent transition-colors">Options</a>
+        <a href="#budget" class="hover:text-tealAccent transition-colors">Budget</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-slate-700 bg-card hover:bg-slate-800 text-xs font-semibold text-slate-200 transition-colors cursor-pointer">
+          <svg class="w-3.5 h-3.5 text-tealAccent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+          </svg>
+          Export PDF
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-16">
+
+    <!-- HERO SECTION WITH KPI CARDS -->
+    <section class="space-y-8">
+      <div class="space-y-4">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-mono font-semibold uppercase tracking-wider bg-teal-500/10 text-tealAccent border border-teal-500/30">
+          <span class="w-1.5 h-1.5 rounded-full bg-tealAccent"></span>
+          <span id="hero-eyebrow">CONFIDENTIAL PRODUCTION PROPOSAL &bull; DECEMBER 2026</span>
+        </div>
+
+        <h1 id="hero-title" class="font-display text-3xl sm:text-5xl font-bold text-white tracking-tight leading-tight">
+          2-5 Minute Reality TV Pitch Reel
+        </h1>
+
+        <p class="text-sm sm:text-base text-slate-400 leading-relaxed max-w-3xl">
+          Three production days following <strong class="text-slate-200">five live streamers</strong> on and off stream with multi-camera coverage and up to 8-channel audio. All crew, <strong class="text-slate-200">$2,200/day equipment rentals</strong>, and the 20% film production fee are bundled directly into the <strong class="text-white">$24,660 full production rate</strong>.
+        </p>
+      </div>
+
+      <!-- 4 KPI Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="p-5 rounded-2xl bg-card border border-slate-800 print-avoid-break">
+          <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400">Full Production Rate (Option A)</div>
+          <div class="font-mono text-2xl sm:text-3xl font-bold text-white mt-1.5">$24,660</div>
+          <div class="text-xs text-slate-400 mt-1">All-in 3-day shoot (Crew + $2,200/day Gear + 20% Fee included) &middot; Edit +$1,500</div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-card border border-teal-500/40 bg-gradient-to-br from-teal-500/10 to-card print-avoid-break">
+          <div class="text-[11px] font-mono uppercase tracking-wider text-tealAccent">Partial Ownership (Option B)</div>
+          <div class="font-mono text-2xl sm:text-3xl font-bold text-tealAccent mt-1.5">$14,780</div>
+          <div class="text-xs text-slate-400 mt-1">40% Discount + Editing Included ($1,500 Value) + 25% Back-End</div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-card border border-amber-500/35 bg-gradient-to-br from-amber-500/10 to-card print-avoid-break">
+          <div class="text-[11px] font-mono uppercase tracking-wider text-amberAccent">Equipment Package (Included)</div>
+          <div class="font-mono text-2xl sm:text-3xl font-bold text-amberAccent mt-1.5">$2,200<span class="text-sm font-normal text-slate-400">/day</span></div>
+          <div class="text-xs text-slate-400 mt-1">$6,600 over 3 days &mdash; Already included inside the $24,660 full rate</div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-card border border-slate-800 print-avoid-break">
+          <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400">Production Scope</div>
+          <div class="font-display text-2xl font-bold text-white mt-1.5">3 Days &middot; 5 Cast</div>
+          <div class="text-xs text-slate-400 mt-1">2&ndash;5 Minute Reality TV Pitch Reel &middot; Up to 8 Wireless Mics</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 01: DEAL STRUCTURE (INVESTMENT OPTIONS) -->
+    <section id="options" class="scroll-mt-24 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <div class="text-xs font-mono uppercase tracking-widest text-tealAccent mb-1">Section 01 // Deal Structure</div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">Investment Options</h2>
+        </div>
+
+        <!-- Interactive Option Toggle Bar -->
+        <div class="inline-flex flex-wrap p-1 rounded-xl bg-elevated border border-slate-800 self-start sm:self-auto no-print" role="tablist">
+          <button id="toggle-B" onclick="setOption('B')" class="px-3.5 py-2 rounded-lg text-xs font-semibold transition-all cursor-pointer">
+            Option B: $14,780 Partial Ownership &mdash; Edit Included
+          </button>
+          <button id="toggle-A" onclick="setOption('A')" class="px-3.5 py-2 rounded-lg text-xs font-semibold transition-all cursor-pointer">
+            Option A: $24,660 Full Rate + $1,500 Edit
+          </button>
+        </div>
+      </div>
+
+      <!-- Two Side-by-Side Interactive Option Cards -->
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Option A Card -->
+        <div id="card-A" onclick="setOption('A')" class="p-6 rounded-2xl bg-card border-2 transition-all cursor-pointer flex flex-col justify-between print-avoid-break">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[11px] font-mono uppercase px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700">Full Production Rate</span>
+              <span class="text-xs font-mono text-slate-400">0% Back-End Equity</span>
+            </div>
+
+            <h3 class="font-display text-xl font-bold text-white">Option A: Full Production Rate</h3>
+
+            <div class="my-4 pb-4 border-b border-slate-800">
+              <div class="flex items-baseline gap-2.5">
+                <span class="font-mono text-4xl font-bold text-white">$24,660</span>
+                <span class="text-xs font-mono text-slate-400">3-Day Shoot All-In</span>
+              </div>
+              <div class="text-xs font-mono text-amberAccent mt-1.5">+$1,500 for 2&ndash;5 Min Reel Edit ($26,160 w/ Edit)</div>
+            </div>
+
+            <ul class="space-y-2.5 text-sm text-slate-300 mb-6">
+              <li class="flex items-start gap-2.5">
+                <span class="text-tealAccent font-bold">&#10003;</span>
+                <span>4-Person Production Crew (<strong>$4,650/day &times; 3 = $13,950</strong>) &mdash; Included</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-tealAccent font-bold">&#10003;</span>
+                <span>Full Equipment Rental Package (<strong>$2,200/day &times; 3 = $6,600</strong>) &mdash; <strong>Included in Full Rate</strong></span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-tealAccent font-bold">&#10003;</span>
+                <span>20% Film Production Fee (<strong>$1,370/day &times; 3 = $4,110</strong>) covering meals, media storage &amp; expenses &mdash; Included</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-amberAccent font-bold">+</span>
+                <span><strong>2&ndash;5 Minute Pitch Reel Edit: +$1,500</strong> (billed separately unless Option B is selected)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-tealAccent font-bold">&#10003;</span>
+                <span>0% Back-End Equity retained by production company</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Prominent Amber Callout Box -->
+          <div class="p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/35 flex items-start gap-2.5">
+            <span class="text-amberAccent text-sm leading-5 shrink-0">&#9733;</span>
+            <p class="text-xs sm:text-sm font-semibold text-amber-200 italic">
+              *PicXL Media retains rights as first choice on local production company*
+            </p>
+          </div>
+        </div>
+
+        <!-- Option B Card -->
+        <div id="card-B" onclick="setOption('B')" class="p-6 rounded-2xl bg-card border-2 transition-all cursor-pointer flex flex-col justify-between print-avoid-break">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[11px] font-mono uppercase px-2.5 py-0.5 rounded-full bg-teal-500/15 text-tealAccent border border-teal-500/30 font-semibold">RECOMMENDED &bull; EDITING INCLUDED</span>
+              <span class="text-xs font-mono text-emerald-400 font-semibold">Saves $11,380</span>
+            </div>
+
+            <h3 class="font-display text-xl font-bold text-white">Option B: Partial Ownership</h3>
+
+            <div class="my-4 pb-4 border-b border-slate-800">
+              <div class="flex items-baseline gap-2.5">
+                <span class="font-mono text-4xl font-bold text-tealAccent">$14,780</span>
+                <span class="text-xs font-mono text-slate-400">40% Upfront Discount</span>
+              </div>
+              <div class="text-xs font-mono text-tealAccent mt-1.5">+ 25% Network Buyout / Back-End Profit</div>
+            </div>
+
+            <ul class="space-y-2.5 text-sm text-slate-300 mb-6">
+              <li class="flex items-start gap-2.5">
+                <span class="text-tealAccent font-bold">&#10003;</span>
+                <span>Same 3-day 4-Person Crew + <strong>$2,200/day Equipment Package</strong> + Meals/Media Storage &mdash; All Included</span>
+              </li>
+              <li class="p-2.5 rounded-xl bg-teal-500/15 border border-teal-500/40 flex items-start gap-2.5">
+                <span class="text-tealAccent font-bold">&#10003;</span>
+                <span class="text-teal-200 font-semibold">2&ndash;5 Minute Pitch Reel Edit INCLUDED ($0 &mdash; saves $1,500)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-tealAccent font-bold">&#10003;</span>
+                <span>40% upfront cash discount off the $24,660 production rate (<strong>$9,880 cash savings; $11,380 total value saved including the $1,500 edit</strong>)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-tealAccent font-bold">&#10003;</span>
+                <span><strong>25% of network buyout or back-end profit</strong></span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Prominent Amber Callout Box -->
+          <div class="p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/35 flex items-start gap-2.5">
+            <span class="text-amberAccent text-sm leading-5 shrink-0">&#9733;</span>
+            <p class="text-xs sm:text-sm font-semibold text-amber-200 italic">
+              *PicXL Media retains rights as first choice on local production company*
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROMINENT HIGHLIGHTED POST-PRODUCTION / EDITING CALLOUT BANNER -->
+      <div class="p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-teal-500/15 via-card to-amber-500/15 border border-teal-500/50 shadow-[0_0_25px_rgba(20,184,166,0.12)] print-avoid-break">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1.5">
+            <div class="inline-flex items-center gap-2 text-[11px] font-mono font-bold uppercase tracking-widest text-tealAccent">
+              <span class="w-2 h-2 rounded-full bg-tealAccent"></span>
+              POST-PRODUCTION / EDITING TERMS
+            </div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-white">
+              Pitch Reel Editing Is Included Free in Option B ($1,500 Value)
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl">
+              Selecting <strong class="text-tealAccent">Option B ($14,780 Partial Ownership)</strong> includes full editing of the 2&ndash;5 minute Reality TV Pitch Reel at <strong class="text-white">$0</strong>. Under <strong class="text-white">Option A (Full Production Rate)</strong>, the 2&ndash;5 minute pitch reel edit is billed separately at <strong class="text-amberAccent">$1,500</strong> (bringing Option A with edit to <strong class="text-white">$26,160</strong>).
+            </p>
+          </div>
+          <div class="shrink-0 flex sm:flex-col items-center sm:items-end gap-2 font-mono text-xs">
+            <span class="px-3 py-1.5 rounded-lg bg-teal-500/20 text-teal-200 border border-teal-500/40 font-bold">Option B: $0 (INCLUDED)</span>
+            <span class="px-3 py-1.5 rounded-lg bg-amber-500/15 text-amber-200 border border-amber-500/40 font-semibold">Option A: +$1,500</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: ITEMIZED PRODUCTION BUDGET & PAYMENT MILESTONES -->
+    <section id="budget" class="scroll-mt-24 space-y-6">
+      <div>
+        <div class="text-xs font-mono uppercase tracking-widest text-tealAccent mb-1">Section 02 // Transparent Breakdown</div>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">Itemized Production Budget &amp; Payment Milestones</h2>
+      </div>
+
+      <!-- Itemized Budget Table -->
+      <div class="rounded-2xl bg-card border border-slate-800 overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-slate-800 bg-elevated text-[11px] font-mono uppercase tracking-wider text-slate-400">
+                <th class="py-3.5 px-5">Line Item</th>
+                <th class="py-3.5 px-4 text-right">Daily Rate</th>
+                <th class="py-3.5 px-5 text-right">3-Day Total</th>
+              </tr>
+            </thead>
+            <tbody id="budget-tbody" class="divide-y divide-slate-800/70 text-sm">
+              <!-- Populated dynamically from PROPOSAL_CONFIG -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Dedicated Amber Rights Banner Directly Below Table -->
+      <div class="p-4 sm:p-5 rounded-2xl bg-amber-500/10 border border-amber-500/35 flex items-start gap-3 print-avoid-break">
+        <span class="text-amberAccent text-base leading-6 shrink-0">&#9733;</span>
+        <p class="text-xs sm:text-sm text-amber-100 leading-relaxed italic">
+          *Under both Option A and Option B, PicXL Media retains rights as first choice on local production company if the series is picked up or purchased.*
+        </p>
+      </div>
+
+      <!-- Live Payment Schedule (50% / 25% / 25%) -->
+      <div class="p-5 sm:p-6 rounded-2xl bg-card border border-slate-800 print-avoid-break">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div class="flex flex-wrap items-center gap-3">
+            <h3 class="font-display text-base sm:text-lg font-semibold text-white">Payment Schedule (50% / 25% / 25%)</h3>
+            <span id="pay-active-label" class="text-xs font-mono text-tealAccent font-semibold">Option B ($14,780 &mdash; Edit Included)</span>
+          </div>
+
+          <!-- Option A Edit Toggle Checkbox (Visible only when Option A is active) -->
+          <label id="edit-toggle-wrap" class="hidden items-center gap-2 text-xs font-mono text-slate-300 bg-elevated px-3 py-1.5 rounded-lg border border-slate-700 cursor-pointer no-print">
+            <input id="include-edit-checkbox" type="checkbox" checked onchange="updatePaymentSchedule()" class="w-3.5 h-3.5 accent-teal-500 rounded cursor-pointer" />
+            <span>Include $1,500 Pitch Reel Edit in Payment Schedule</span>
+          </label>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-4">
+          <div class="p-4 rounded-xl bg-elevated border border-slate-800">
+            <div class="flex justify-between text-[11px] font-mono text-slate-400 mb-1">
+              <span class="text-tealAccent font-semibold">1. DEPOSIT</span>
+              <span>50%</span>
+            </div>
+            <div id="pay-1" class="font-mono text-2xl font-bold text-white">$7,390</div>
+            <div class="text-xs text-slate-500 mt-1">Due upon booking to lock crew &amp; gear</div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-elevated border border-slate-800">
+            <div class="flex justify-between text-[11px] font-mono text-slate-400 mb-1">
+              <span class="text-slate-300 font-semibold">2. WRAP (DAY 3)</span>
+              <span>25%</span>
+            </div>
+            <div id="pay-2" class="font-mono text-2xl font-bold text-white">$3,695</div>
+            <div class="text-xs text-slate-500 mt-1">Due upon completion of Shoot Day 3</div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-elevated border border-slate-800">
+            <div class="flex justify-between text-[11px] font-mono text-slate-400 mb-1">
+              <span class="text-slate-300 font-semibold">3. PICTURE LOCK</span>
+              <span>25%</span>
+            </div>
+            <div id="pay-3" class="font-mono text-2xl font-bold text-white">$3,695</div>
+            <div class="text-xs text-slate-500 mt-1">2&ndash;5 Min Pitch Reel final master delivery</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- CLEAN SINGLE-LINE FOOTER -->
+  <footer class="border-t border-slate-800/80 py-8 px-4 text-center text-xs text-slate-500">
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3">
+      <span id="footer-text">PicXL Media &bull; 2-5 Minute Reality TV Pitch Reel Proposal &bull; Valid for 30 Days</span>
+      <span class="hidden sm:inline text-slate-700">&bull;</span>
+      <a id="footer-link" href="https://www.picxlmedia.com" target="_blank" rel="noopener noreferrer" class="font-mono font-semibold text-tealAccent hover:text-teal-300 underline underline-offset-4 transition-colors">www.picxlmedia.com</a>
+    </div>
+  </footer>
+
+  <script>
+    /* =========================================================================
+       PROPOSAL_CONFIG — Edit company, client, date, or rates here & re-deploy
+    ========================================================================= */
+    const PROPOSAL_CONFIG = {
+      productionCompany: "PicXL Media",
+      websiteDisplay: "www.picxlmedia.com",
+      websiteUrl: "https://www.picxlmedia.com",
+      clientName: "[CLIENT / CREATOR GROUP]",
+      projectTitle: "2-5 Minute Reality TV Pitch Reel",
+      proposalDate: "DECEMBER 2026",
+      validDays: 30,
+      shootDays: 3,
+
+      options: {
+        A: {
+          id: "A",
+          label: "Option A ($24,660)",
+          total: 24660,
+          editFee: 1500
+        },
+        B: {
+          id: "B",
+          label: "Option B ($14,780 — Edit Included)",
+          total: 14780,
+          savingsInclEdit: 11380
+        }
+      },
+
+      crew: [
+        { name: "Director / A Cam", daily: 1500 },
+        { name: "DP / B Cam", daily: 1250 },
+        { name: "C Cam Op / Lighting", daily: 1100 },
+        { name: "Sound Engineer", daily: 800, badge: "8-CH AUDIO" }
+      ],
+
+      equipment: [
+        { name: "2 DJI Ronin 4D's (A&B Cams)", daily: 600 },
+        { name: "Sony Cine Cam (C Cam)", daily: 150 },
+        { name: "Tripods", daily: 250 },
+        { name: "Lens Kit", daily: 100 },
+        { name: "Video Monitors", daily: 200 },
+        { name: "Mics (Up to 8-Ch Audio)", daily: 400, badge: "8-CH AUDIO" },
+        { name: "3 Lighting Kit", daily: 350 },
+        { name: "Stands", daily: 150 }
+      ],
+
+      productionFee: {
+        name: "Meals, Media Storage & Production Expenses (20% of $6,850/day direct)",
+        daily: 1370
+      }
+    };
+
+    let currentOption = "B";
+
+    /* =========================================================================
+       APPLICATION LOGIC
+    ========================================================================= */
+    function fmt(n) {
+      return "$" + Number(n).toLocaleString("en-US", { maximumFractionDigits: 0 });
+    }
+
+    function initMeta() {
+      document.getElementById("nav-company").textContent = PROPOSAL_CONFIG.productionCompany;
+      document.getElementById("hero-title").textContent = PROPOSAL_CONFIG.projectTitle;
+      document.getElementById("hero-eyebrow").textContent =
+        `CONFIDENTIAL PRODUCTION PROPOSAL • ${PROPOSAL_CONFIG.proposalDate}`;
+      document.getElementById("footer-text").textContent =
+        `${PROPOSAL_CONFIG.productionCompany} • ${PROPOSAL_CONFIG.projectTitle} Proposal • Valid for ${PROPOSAL_CONFIG.validDays} Days`;
+      const footerLink = document.getElementById("footer-link");
+      footerLink.textContent = PROPOSAL_CONFIG.websiteDisplay;
+      footerLink.href = PROPOSAL_CONFIG.websiteUrl;
+    }
+
+    function updatePaymentSchedule() {
+      const opt = currentOption;
+      const editToggleWrap = document.getElementById("edit-toggle-wrap");
+      const includeEdit = document.getElementById("include-edit-checkbox").checked;
+
+      let total = PROPOSAL_CONFIG.options[opt].total;
+      let label = PROPOSAL_CONFIG.options[opt].label;
+
+      if (opt === "A") {
+        editToggleWrap.classList.remove("hidden");
+        editToggleWrap.classList.add("inline-flex");
+        if (includeEdit) {
+          total += PROPOSAL_CONFIG.options.A.editFee;
+          label = `Option A (${fmt(total)} — Includes $1,500 Edit)`;
+        } else {
+          label = `Option A (${fmt(total)} — Shoot Only, Edit +$1,500)`;
+        }
+      } else {
+        editToggleWrap.classList.add("hidden");
+        editToggleWrap.classList.remove("inline-flex");
+      }
+
+      const m1 = total * 0.5;
+      const m2 = total * 0.25;
+      const m3 = total * 0.25;
+
+      document.getElementById("pay-active-label").textContent = label;
+      document.getElementById("pay-1").textContent = fmt(m1);
+      document.getElementById("pay-2").textContent = fmt(m2);
+      document.getElementById("pay-3").textContent = fmt(m3);
+    }
+
+    function setOption(opt) {
+      currentOption = opt;
+
+      // Update Toggle Buttons
+      const btnA = document.getElementById("toggle-A");
+      const btnB = document.getElementById("toggle-B");
+      btnA.className = "px-3.5 py-2 rounded-lg text-xs font-semibold transition-all cursor-pointer " +
+        (opt === "A" ? "bg-slate-200 text-obsidian shadow" : "text-slate-400 hover:text-white");
+      btnB.className = "px-3.5 py-2 rounded-lg text-xs font-semibold transition-all cursor-pointer " +
+        (opt === "B" ? "bg-tealAccent text-obsidian shadow" : "text-slate-400 hover:text-white");
+
+      // Update Option Cards
+      const cardA = document.getElementById("card-A");
+      const cardB = document.getElementById("card-B");
+      if (opt === "A") {
+        cardA.classList.add("border-slate-300", "ring-1", "ring-slate-400/40");
+        cardA.classList.remove("border-slate-800", "opacity-75");
+        cardB.classList.remove("border-tealAccent", "ring-1", "ring-teal-500/40");
+        cardB.classList.add("border-slate-800", "opacity-75");
+      } else {
+        cardB.classList.add("border-tealAccent", "ring-1", "ring-teal-500/40");
+        cardB.classList.remove("border-slate-800", "opacity-75");
+        cardA.classList.remove("border-slate-300", "ring-1", "ring-slate-400/40");
+        cardA.classList.add("border-slate-800", "opacity-75");
+      }
+
+      updatePaymentSchedule();
+    }
+
+    function renderBudgetTable() {
+      const days = PROPOSAL_CONFIG.shootDays;
+      const crewDaily = PROPOSAL_CONFIG.crew.reduce((sum, item) => sum + item.daily, 0);
+      const equipDaily = PROPOSAL_CONFIG.equipment.reduce((sum, item) => sum + item.daily, 0);
+      const feeDaily = PROPOSAL_CONFIG.productionFee.daily;
+      const fullDaily = crewDaily + equipDaily + feeDaily;
+      const fullTotal = fullDaily * days;
+      const editFee = PROPOSAL_CONFIG.options.A.editFee;
+      const optAWithEdit = fullTotal + editFee;
+      const optB = PROPOSAL_CONFIG.options.B;
+
+      const buildRows = (items) => items.map(item => `
+        <tr class="hover:bg-slate-800/30 transition-colors">
+          <td class="py-3 px-5 text-slate-200">
+            ${item.name}
+            ${item.badge ? `<span class="ml-2 px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold bg-amber-500/15 text-amberAccent border border-amber-500/30">${item.badge}</span>` : ""}
+          </td>
+          <td class="py-3 px-4 text-right font-mono text-slate-400">${fmt(item.daily)}/day</td>
+          <td class="py-3 px-5 text-right font-mono text-slate-200">${fmt(item.daily * days)}</td>
+        </tr>
+      `).join("");
+
+      document.getElementById("budget-tbody").innerHTML = `
+        <tr class="bg-elevated">
+          <td colspan="3" class="py-2.5 px-5 text-xs font-mono font-semibold uppercase tracking-wider text-tealAccent">
+            CREW RATES (${fmt(crewDaily)}/day | ${fmt(crewDaily * days)} 3-Day Total &mdash; Included in Full Rate)
+          </td>
+        </tr>
+        ${buildRows(PROPOSAL_CONFIG.crew)}
+
+        <tr class="bg-elevated">
+          <td colspan="3" class="py-2.5 px-5 text-xs font-mono font-semibold uppercase tracking-wider text-tealAccent">
+            EQUIPMENT RENTAL (${fmt(equipDaily)}/day | ${fmt(equipDaily * days)} 3-Day Total &mdash; Included in Full Rate)
+          </td>
+        </tr>
+        ${buildRows(PROPOSAL_CONFIG.equipment)}
+
+        <tr class="bg-elevated">
+          <td colspan="3" class="py-2.5 px-5 text-xs font-mono font-semibold uppercase tracking-wider text-tealAccent">
+            FILM PRODUCTION FEE &mdash; 20% (${fmt(feeDaily)}/day | ${fmt(feeDaily * days)} 3-Day Total &mdash; Included in Full Rate)
+          </td>
+        </tr>
+        <tr class="hover:bg-slate-800/30 transition-colors">
+          <td class="py-3 px-5 text-slate-200">${PROPOSAL_CONFIG.productionFee.name}</td>
+          <td class="py-3 px-4 text-right font-mono text-slate-400">${fmt(feeDaily)}/day</td>
+          <td class="py-3 px-5 text-right font-mono text-slate-200">${fmt(feeDaily * days)}</td>
+        </tr>
+
+        <!-- SUMMARY ROWS -->
+        <tr class="bg-obsidian font-mono border-t-2 border-slate-700">
+          <td class="py-3.5 px-5 font-display font-bold text-white text-sm sm:text-base">
+            Full 3-Day Production Total (Option A &mdash; Crew + Equipment + 20% Fee Included)
+          </td>
+          <td class="py-3.5 px-4 text-right font-semibold text-slate-300">${fmt(fullDaily)}/day</td>
+          <td class="py-3.5 px-5 text-right font-bold text-white text-base sm:text-lg">${fmt(fullTotal)}</td>
+        </tr>
+        <tr class="bg-amber-500/10 font-mono border-t border-amber-500/30">
+          <td class="py-3.5 px-5 font-display font-semibold text-amber-200 text-sm">
+            2&ndash;5 Minute Pitch Reel Edit (Option A: +$1,500 | Option B: INCLUDED at $0)
+          </td>
+          <td class="py-3.5 px-4 text-right text-xs text-slate-400">Flat</td>
+          <td class="py-3.5 px-5 text-right text-xs sm:text-sm font-bold">
+            <span class="text-amberAccent">Opt A: +${fmt(editFee)}</span>
+            <span class="text-slate-500 mx-1">/</span>
+            <span class="text-tealAccent">Opt B: INCLUDED</span>
+          </td>
+        </tr>
+        <tr class="bg-elevated font-mono border-t border-slate-800">
+          <td class="py-3.5 px-5 font-display font-bold text-slate-200 text-sm sm:text-base">
+            Option A Total (With 2&ndash;5 Min Pitch Reel Edit)
+          </td>
+          <td class="py-3.5 px-4 text-right text-xs text-slate-400">All-In</td>
+          <td class="py-3.5 px-5 text-right font-bold text-white text-base sm:text-lg">${fmt(optAWithEdit)}</td>
+        </tr>
+        <tr class="bg-teal-500/10 font-mono border-t border-teal-500/30">
+          <td class="py-4 px-5 font-display font-bold text-tealAccent text-sm sm:text-base">
+            Option B Total (40% Discount + Editing Included + 25% Back-End)
+          </td>
+          <td class="py-4 px-4 text-right text-xs font-semibold text-emerald-400">Total Savings: ${fmt(optB.savingsInclEdit)} incl. edit</td>
+          <td class="py-4 px-5 text-right font-bold text-tealAccent text-base sm:text-lg">${fmt(optB.total)}</td>
+        </tr>
+      `;
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      initMeta();
+      renderBudgetTable();
+      setOption("B");
+    });
+  </script>
+</body>
+</html>
